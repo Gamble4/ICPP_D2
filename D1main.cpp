@@ -1,8 +1,6 @@
 #include "src/D1.hpp"
 #include <iostream>
 #include <random>
-#include <iomanip>
-#include <algorithm>
 
 
 int main(void)
