@@ -5,7 +5,9 @@
 
 int main(void)
 {
-    const int npoints = 8;    
+    int npoints;
+    std::cout << "please enter the length of set (int): ";
+    std::cin >> npoints;
     std::random_device rd;    
     std::uniform_int_distribution<int> dist(0, 9);
     
