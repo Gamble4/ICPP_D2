@@ -3,23 +3,41 @@
 #include <random>
 
 
+void printVec(std::vector<int>& v)
+{
+    std::cout << "( ";
+    for (int& i : v)
+    {
+        std::cout << i << ", ";
+    }
+    std::cout << ")\n";
+}
+
 int main(void)
 {
-    int npoints;
-    std::cout << "please enter the length of set (int): ";
-    std::cin >> npoints;
+    constexpr int npoints = 8;
+    //std::cout << "please enter the length of set (int): ";
+    //std::cin >> npoints;
     std::random_device rd;    
     std::uniform_int_distribution<int> dist(0, 9);
+    int sample;
     
     std::set<int> set;
-
+    std::vector<int> total;
+    total.reserve(npoints);
+    
     for (int i=0; i< npoints; i++)
     {        
-        set.insert(dist(rd));       
+        sample = dist(rd);
+        total.push_back(sample);
+        set.insert(sample);
     }
+    
+    std::cout << "generated numbers: \n" ;
+    printVec(total);
 
     std::set<int>::iterator found_ubound, lbound = set.begin();
-    std::cout << "entire set: \n";
+    std::cout << "set representation: \n";
     printSet( set.begin(), set.end()); 
     std::cout << "\n";
 
@@ -33,5 +51,6 @@ int main(void)
         std::cout << "\n";
         lbound = ++found_ubound;
     }
-    
+
+
 }

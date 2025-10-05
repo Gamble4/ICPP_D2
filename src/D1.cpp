@@ -1,6 +1,7 @@
 #include "D1.hpp"
 #include <iostream>
 #include <set>
+#include <vector>
 
 
 void printSet(std::set<int>::iterator it1, std::set<int>::iterator it2)

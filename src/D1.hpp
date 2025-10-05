@@ -1,4 +1,5 @@
 #include <set>
+#include <vector>
 
 #ifndef D1_HEADER
 #define D1_HEADER
@@ -25,5 +26,6 @@ void printInterval(std::set<int>::iterator lbound, std::set<int>::iterator uboun
 * @param[ubound] the iterator correspoding to the upper bound of the set
 */
 std::set<int>::iterator findCoherentSet(std::set<int>::iterator lbound, std::set<int>::iterator ubound);
+
 
 #endif 
